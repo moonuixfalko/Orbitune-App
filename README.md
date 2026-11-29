@@ -4,6 +4,15 @@ A local stem-separation studio: drop in a track, pick the channels you want, and
 vocals, drums, bass, guitar, piano, synth and a vocal-free instrumental back as separate
 WAV files — playable in a built-in mixer that never uploads your audio anywhere.
 
+## Screenshots
+
+| Light | Dark |
+|---|---|
+| ![Orbitune in light mode](frontend/public/orbitune-light.png) | ![Orbitune in dark mode](frontend/public/orbitune-dark.png) |
+
+The interface ships with a warm light theme and a matching dark theme; the toggle sits in
+the top bar and the choice is remembered between sessions.
+
 ## Two engines
 
 | | Browser DSP | Local AI |
