@@ -2,7 +2,7 @@
 
 A local stem-separation studio: drop in a track, pick the channels you want, and get
 vocals, drums, bass, guitar, piano, synth and a vocal-free instrumental back as separate
-WAV files — playable in a built-in mixer that never uploads your audio anywhere.
+WAV files. playable in a built-in mixer that never uploads your audio anywhere.
 
 ## Screenshots
 
