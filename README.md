@@ -4,10 +4,6 @@ A local stem-separation studio: drop in a track, pick the channels you want, and
 vocals, drums, bass, guitar, piano, synth and a vocal-free instrumental back as separate
 WAV files — playable in a built-in mixer that never uploads your audio anywhere.
 
-![Orbitune](frontend/public/orbitune-preview.png)
-
-> The screenshot above is optional; remove the line if the image is not present.
-
 ## Two engines
 
 | | Browser DSP | Local AI |
