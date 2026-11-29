@@ -1,0 +1,14 @@
+backend/.venv/
+backend/.bin/
+backend/tmp_orbitune_jobs/
+backend/__pycache__/
+**/__pycache__/
+frontend/node_modules/
+frontend/.vite/
+.ui-check/
+.cloud-attachments/
+.freebuff/
+*.log
+.env
+.env.*
+*.tsbuildinfo
